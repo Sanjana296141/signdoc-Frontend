@@ -1,16 +1,98 @@
-# React + Vite
+# SignDoc Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern digital document signing application built using React and Vite. SignDoc allows users to upload PDF documents, create personalized signatures, add initials, dates, text fields, and company stamps, then download the signed PDF instantly.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* User Registration and Login
+* JWT Authentication
+* Upload PDF Documents
+* Create Custom Signatures
+* Drag and Drop Signature Placement
+* Add Initials
+* Add Date Fields
+* Add Custom Text Fields
+* Add Company Stamps
+* Move and Delete Added Elements
+* Download Signed PDF
+* Responsive Dashboard
+* Document Statistics Tracking
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Frontend
 
-## Expanding the ESLint configuration
+* React.js
+* Vite
+* React Router DOM
+* Tailwind CSS
+* Axios
+* React PDF
+* PDF-lib
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Backend
+
+* FastAPI
+* Python
+* JWT Authentication
+* SQLite
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/your-username/signdoc-frontend.git
+```
+
+Navigate to the project:
+
+```bash
+cd signdoc-frontend
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start development server:
+
+```bash
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+## Usage
+
+1. Register a new account.
+2. Login to the platform.
+3. Upload a PDF document.
+4. Create or select a signature.
+5. Drag and place signatures, initials, dates, text fields, and stamps.
+6. Download the signed PDF.
+7. Manage documents from the dashboard.
+
+## Future Enhancements
+
+* Multi-page signature placement
+* Email invitations for signers
+* Multiple signer workflow
+* Cloud storage integration
+* Audit logs
+* Signature verification system
+* Document history tracking
+
+## Author
+
+Sanjana
+
+## License
+
+This project is developed for educational and internship purposes.
